@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}FRAUDETECTIVE SOC - HOME{% endblock %}
+{# AI Assistance Disclosure:
+I used Grok (xAI) to help with code structure, template inheritance, detailed comments, and small improvements.
+I chose the rules and the workflow. All data and thresholds are simulated.#}
+
+{% block content %}
+
+    {# everything inside this block replaces the block content in layout.html #}
+    <div class="text-center mt-5">
+         {# text in size h1 #}
+        <h1>FraudDetective</h1>
+         {# define paragraph of class lead for bootstrap design #}
+        <p class="lead">A simulated fraud alert queue. All data is synthetic.</p>
+         {# hyperlink button to go to dashboard #}
+        <a href="/dashboard" class="btn btn-danger btn-lg">Go to Dashboard</a>
+    </div>
+{% endblock %}
