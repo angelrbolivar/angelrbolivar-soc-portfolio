@@ -43,8 +43,8 @@ Open `http://127.0.0.1:5000/dashboard` and click **Generate alerts**.
 - Several signals are random events, not calculations on real transaction history.
 - There are no automated tests yet.
 
-## AI help
+## How I used AI
 
-The first version, my CS50x final project, was built with help from Grok. Version 2 was refactored with Claude. I chose the rules and the workflow, and I reviewed and tested the code.
+I built this as my CS50x final project. I wrote the original logic and used AI as a guide, reviewing the code, styling and scripts myself in Visual Studio Code. Grok helped with code structure and debugging, and with adapting the project for this portfolio. Claude helped refactor version 2: independent rules, database-assigned IDs and POST-only actions. Claude also set the demo values, measured the results and edited the documentation.
 
 [Video of the original CS50x version](https://www.youtube.com/watch?v=ay6bLBLlhBU)

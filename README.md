@@ -18,13 +18,13 @@ I exposed a Windows machine in Azure to the internet, set up three alert rules a
 
 ### 2. Fraud alert dashboard (Python, Flask, SQLite)
 
-A small web app that checks simulated transfers against fraud rules, puts the most serious alerts first and records each decision. The first version rated most alerts High, so the ranking was useless. I traced it to the rule logic and biased test data. With the same demo values, the fix takes High alerts from about 76% to about 30%.
+A small web app that checks simulated transfers against fraud rules, puts the most serious alerts first and records each decision. The first version rated most alerts High, so the ranking was useless. Working with AI tools, I traced it to the rule logic and biased test data. With the same demo values, the fix takes High alerts from about 76% to about 30%.
 
 [Code and write-up](alert-triage-dashboard/)
 
 ![Alert queue](alert-triage-dashboard/screenshots/queue.png)
 
-> Built with help from Grok and Claude. The rules, thresholds and data are invented for this demo.
+> My CS50x final project, later improved for this portfolio. I wrote the original logic, with Grok and Claude as AI help. The rules, thresholds and data are invented for this demo.
 
 ### 3. Tracing a phishing attack in Splunk
 
